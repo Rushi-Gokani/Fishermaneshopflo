@@ -16,9 +16,8 @@
       "blocks": {
         "announcement_yhR6GL": {
           "type": "announcement",
-          "disabled": true,
           "settings": {
-            "text": "<p>Notice – There will be No Dispatches between 25th to 27th Dec during Christmas weekend. Orders received during these days will be Dispatched from 28th Dec.</p>"
+            "text": "<p>Notice – No Dispatches between 25th to 27th Dec during Christmas weekend. Dispatches will resume from 28th Dec.</p>"
           }
         },
         "announcement_X7gMka": {
